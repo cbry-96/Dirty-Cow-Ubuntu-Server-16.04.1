@@ -1,7 +1,7 @@
 # Dirty COW — Escalada de privilegios en Ubuntu Server 16.04.1
 
 ![CVE](https://img.shields.io/badge/CVE-2016--5195-red)
-![Severidad](https://img.shields.io/badge/Severidad-Cr%C3%ADtica%20(CVSS%207.8)-red)
+![Severidad](https://img.shields.io/badge/Severidad-Alta%20(CVSS%207.8)-orange)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Ubuntu%20Server%2016.04.1-orange)
 ![Bootcamp](https://img.shields.io/badge/4Geeks-Cybersecurity%20Bootcamp-blue)
 ![Estado](https://img.shields.io/badge/Estado-Completado-brightgreen)
@@ -80,7 +80,7 @@ Ejecución del exploit con la opción `-s` para desactivar el *dirty writeback* 
 
 El exploit sobrescribe la entrada de root en `/etc/passwd` con una contraseña conocida (`dirtyCowFun`), permitiendo acceder como root.
 
-![Ejecución del exploit y acceso como root](dirtyrootpasswoord.png)
+![Ejecución del exploit y acceso como root](dirtyrootpassword.png)
 *Ejecución exitosa del exploit: se obtiene una shell con privilegios de root.*
 
 ---
@@ -105,7 +105,7 @@ cat FlagUserRoot.txt
 
 | ID | Hallazgo | CVE | Severidad |
 |----|----------|-----|-----------|
-| F-01 | Kernel vulnerable a Dirty COW — permite escalada de privilegios a root | CVE-2016-5195 | 🔴 Crítica (CVSS 7.8) |
+| F-01 | Kernel vulnerable a Dirty COW — permite escalada de privilegios a root | CVE-2016-5195 | 🟠 Alta (CVSS 7.8) |
 | F-02 | Sistema sin parches de seguridad aplicados | — | 🔴 Crítica |
 
 ---
@@ -136,8 +136,7 @@ cat FlagUserRoot.txt
 Dirty-Cow-Ubuntu-Server-16.04.1/
 ├── README.md
 ├── 40847.cpp                  # Exploit CVE-2016-5195 (EDB-ID 40847)
-├── FlagUserRoot.txt           # Flag del ejercicio
-├── dirtyrootpasswoord.png     # Evidencia: ejecución del exploit
+├── dirtyrootpassword.png     # Evidencia: ejecución del exploit
 ├── flagroot.png               # Evidencia: captura del flag
 └── .gitignore
 ```
